@@ -95,7 +95,7 @@ jobs:
           path: |
             videos/${{ matrix.slug }}/dist
             videos/${{ matrix.slug }}/poster.png
-          key: render-v1-${{ matrix.slug }}-${{ hashFiles(format('videos/{0}/*.ts', matrix.slug), format('videos/{0}/scenes/**', matrix.slug), format('videos/{0}/film.json', matrix.slug), format('videos/{0}/meta.json', matrix.slug), format('videos/{0}/script.json', matrix.slug), format('videos/{0}/tsconfig.json', matrix.slug), 'factory/**', 'package.json', 'tsconfig.base.json') }}
+          key: render-v1-${{ matrix.slug }}-${{ hashFiles(format('videos/{0}/*.ts', matrix.slug), format('videos/{0}/scenes/**', matrix.slug), format('videos/{0}/data/**', matrix.slug), format('videos/{0}/assets/**', matrix.slug), format('videos/{0}/film.json', matrix.slug), format('videos/{0}/meta.json', matrix.slug), format('videos/{0}/script.json', matrix.slug), format('videos/{0}/tsconfig.json', matrix.slug), 'factory/**', 'package.json', 'tsconfig.base.json') }}
           restore-keys: |
             render-v1-${{ matrix.slug }}-
 
@@ -104,9 +104,10 @@ jobs:
         with:
           path: |
             videos/${{ matrix.slug }}/audio
+            videos/${{ matrix.slug }}/assets/score.wav
             videos/${{ matrix.slug }}/narration.wav
             videos/${{ matrix.slug }}/timing.json
-          key: audio-v1-${{ matrix.slug }}-${{ hashFiles(format('videos/{0}/script.json', matrix.slug), format('videos/{0}/film.json', matrix.slug)) }}
+          key: audio-v1-${{ matrix.slug }}-${{ hashFiles(format('videos/{0}/script.json', matrix.slug), format('videos/{0}/score.json', matrix.slug), format('videos/{0}/*.py', matrix.slug), format('videos/{0}/film.json', matrix.slug)) }}
           restore-keys: |
             audio-v1-${{ matrix.slug }}-
 
@@ -116,10 +117,11 @@ jobs:
       - name: Link cached Vizmatic
         run: ./factory/setup-vizmatic.sh
 
-      - name: Render video if changed (Kokoro default, skips cached voice/mix/render)
+      - name: Render video if changed (Kokoro default, skips cached voice/mix/render), or download its release
         env:
           VIZMATIC_VOICE_PROVIDER: kokoro
           VIZMATIC_BACKEND: cpu
+          VIZMATIC_RELEASED: "1"
         run: |
           if [[ "${{ inputs.rebuild_all }}" == "true" ]]; then
             uv run factory/build.py "${{ matrix.slug }}" --force

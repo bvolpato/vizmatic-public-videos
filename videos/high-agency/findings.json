@@ -1,0 +1,14 @@
+[
+  {"code": "film.text_crossed", "severity": "error", "text": "Who do you call?", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "But nothing says you have to float.", "why": "A dark band is between the text and the streaks behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "Not one of those is physics.", "why": "A dark band is between the text and the bricks behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "So what's holding you?", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "a cell you built yourself", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "Five bars.", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "Let's take them out.", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "error", "text": "Ask what would guarantee failure.\nThen do the opposite.", "why": "A dark band is between the text and the bars behind it."},
+  {"code": "film.text_crossed", "severity": "warning", "most": 63, "why": "Sparks and rings of a burst, or the flash of a hit. Most of them are shorter than half a second."},
+  {"code": "film.text_small", "severity": "warning", "most": 6, "why": "The keys and the display of a phone are small, because they are a phone."},
+  {"code": "film.off_canvas", "severity": "warning", "most": 5, "why": "A title, a name or a label leaves the frame while it moves."},
+  {"code": "film.text_brief", "severity": "warning", "text": "1 CALL", "why": "The display of the phone, for one ring. The first scene showed the same words."}
+]

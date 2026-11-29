@@ -1,0 +1,16 @@
+{
+  "title": "High Agency: Be the One They Call",
+  "description": "You wake up in a jail cell, far from home, with one phone call. Who do you call? A five-minute film on high agency, after the essay by George Mack: a current, a propeller, a wearable computer for roulette, two brothers with a kite, and five bars that come out one by one.",
+  "category": "Ideas & History",
+  "featured": true,
+  "published": "2026-11-28",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "posterAt": 213.5,
+  "score": "score.py",
+  "release": {
+    "url": "https://github.com/bvolpato/vizmatic-public-videos/releases/download/high-agency-2026-11-28/High-Agency-Be-the-One-They-Call.mp4",
+    "sha256": "7fc25c56aed249042e66de5326f5f2af80c16453539e9157eb65bed5c88d318e"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "timeline": {
+    "intro": 0,
+    "pause": 2.0,
+    "gap": 0.5,
+    "tail": 4.5
+  },
+  "pronounce": {
+    "Thorp": "Thorpe",
+    "1961": "nineteen sixty-one"
+  },
+  "scenes": [
+    {
+      "id": "call",
+      "title": "One phone call",
+      "beats": [
+        {
+          "say": "You wake up in a jail cell, far from home. No lawyer. No money. No idea what the charge is.",
+          "hold": 0.645
+        },
+        {
+          "say": "You get one phone call. One. Who do you call?",
+          "hold": 1.3
+        },
+        {
+          "say": "Someone just came to mind. Maybe not the smartest person you know. Maybe not the richest. You picked the one who would find a way.",
+          "hold": 0.475
+        },
+        {
+          "say": "What you just saw in them has a name. High agency!",
+          "hold": 1.6
+        },
+        {
+          "say": "And you can grow it. Starting now.",
+          "hold": 0.855
+        }
+      ]
+    },
+    {
+      "id": "current",
+      "title": "Against the current",
+      "beats": [
+        {
+          "say": "Most days come with a current. You wait to be told. You wait to be ready. You wait to see what happens. And the current carries you.",
+          "hold": 0.483
+        },
+        {
+          "say": "But nothing says you have to float.",
+          "hold": 1.247
+        },
+        {
+          "say": "The optimist says the glass is half full. The pessimist says it's half empty. High agency says: you are the tap!",
+          "hold": 1.7
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "title": "Three blades",
+      "beats": [
+        {
+          "say": "George Mack, who wrote the essay behind this film, says it takes three skills that rarely meet in one person.",
+          "hold": 0.375
+        },
+        {
+          "say": "Clear thinking: you see the problem as it really is.",
+          "hold": 0.55
+        },
+        {
+          "say": "A bias to action: you move before it feels comfortable.",
+          "hold": 0.25
+        },
+        {
+          "say": "And the nerve to disagree: when someone says no, your thinking is just getting started.",
+          "hold": 0.5
+        },
+        {
+          "say": "Lose one blade, and the whole thing shakes itself apart.",
+          "hold": 0.612
+        },
+        {
+          "say": "But get all three turning, and you fly!",
+          "hold": 1.593
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "title": "Is it physics?",
+      "beats": [
+        {
+          "say": "Now meet the word that keeps most people on the ground. Impossible.",
+          "hold": 0.755
+        },
+        {
+          "say": "Next time you hear it, ask one question. Does this break the laws of physics?",
+          "hold": 1.175
+        },
+        {
+          "say": "Nobody has ever done it. You're too late. You're not the type. They'll say no. Look closely. Not one of those is physics!",
+          "hold": 1.25
+        },
+        {
+          "say": "In 1961, everyone knew you couldn't beat roulette. Ed Thorp and Claude Shannon saw a ball, obeying physics.",
+          "hold": 0.647
+        },
+        {
+          "say": "So they built the first wearable computer, the size of a cigarette pack, and worked it with a toe. Their expected edge: forty-four percent!",
+          "hold": 1.231
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "title": "Level one was a letter",
+      "beats": [
+        {
+          "say": "Then there's Wilbur. Eighteen, with college ahead of him, when a hockey stick smashes into his face.",
+          "hold": 0.4
+        },
+        {
+          "say": "He spends three years at home, unwell, caring for his dying mother. Life is happening to Wilbur.",
+          "hold": 1.042
+        },
+        {
+          "say": "Years later he has a bicycle shop, and a question. Birds fly. So flying doesn't break the laws of physics. So why can't we?",
+          "hold": 0.84
+        },
+        {
+          "say": "He doesn't start with an airplane. He starts with a letter, asking the Smithsonian for everything it has on flight. I am an enthusiast, he writes, but not a crank.",
+          "hold": 0.76
+        },
+        {
+          "say": "Then comes a kite. Then a glider. Then a beach hundreds of miles from home, because that's where the wind is.",
+          "hold": 0.72
+        },
+        {
+          "say": "And it goes badly. The wings don't lift. The glider drops into the sand. In nineteen oh one, Wilbur says it out loud: not within a thousand years would man ever fly.",
+          "hold": 2.03
+        },
+        {
+          "say": "And then? They go home, build a wind tunnel out of a wooden box, and test some two hundred wings.",
+          "hold": 0.705
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "title": "Sixty-nine days",
+      "beats": [
+        {
+          "say": "October, nineteen oh three. The New York Times says a flying machine might take one million to ten million years.",
+          "hold": 1.23
+        },
+        {
+          "say": "It took sixty-nine days!",
+          "hold": 1.825
+        },
+        {
+          "say": "Twelve seconds. One hundred and twenty feet. By noon, fifty-nine seconds. Eight hundred and fifty-two feet!",
+          "hold": 0.54
+        },
+        {
+          "say": "Two brothers, a bicycle shop, and a problem most people laughed at.",
+          "hold": 0.825
+        },
+        {
+          "say": "Sixty-six years later, a piece of that airplane landed on the moon.",
+          "hold": 2.225
+        }
+      ]
+    },
+    {
+      "id": "bars",
+      "title": "The unlocked door",
+      "beats": [
+        {
+          "say": "So what's holding you? Usually, it's a cell you built yourself. Five bars. Let's take them out.",
+          "hold": 0.69
+        },
+        {
+          "say": "It's too vague? Write it down, in one plain sentence.",
+          "hold": 0.755
+        },
+        {
+          "say": "It's too complicated? Ask what would guarantee failure. Then do the opposite.",
+          "hold": 0.46
+        },
+        {
+          "say": "It's always been this way? Ask what you would do with ten times the agency.",
+          "hold": 0.655
+        },
+        {
+          "say": "What if it goes wrong? Call it an experiment, and run it.",
+          "hold": 0.455
+        },
+        {
+          "say": "It's too big? Then shrink it. What is level one?",
+          "hold": 0.97
+        },
+        {
+          "say": "You were the prisoner. You were also the guard. And that door was never locked.",
+          "hold": 1.895
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": "This one",
+      "beats": [
+        {
+          "say": "A long life is about four thousand weeks. The ones behind you are spent. The ones ahead aren't here yet. You get to steer exactly one. This one.",
+          "hold": 1.01
+        },
+        {
+          "say": "So pick the thing. You already know what it is. Send the message. Open the blank page. Write the letter. Make it small. Make it real. Do it today. Then come back tomorrow, and do it again.",
+          "hold": 0.655
+        },
+        {
+          "say": "Because somewhere, someday, someone is going to get one phone call.",
+          "hold": 2.5
+        },
+        {
+          "say": "Be the one they call.",
+          "hold": 3.5
+        }
+      ]
+    }
+  ]
+}

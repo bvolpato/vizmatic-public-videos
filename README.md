@@ -1,10 +1,10 @@
 # Vizmatic Public Videos
 
-Open-source, code-first cinematic explainer videos covering AI internals, mathematics, quantum interference, cryptography, Rust concurrency, distributed consensus, Linux virtualization, and storage -- authored in TypeScript and rendered reproducibly with **[Vizmatic](https://bvolpato.github.io/vizmatic/)**.
+Open-source, code-first cinematic explainer videos covering AI internals, mathematics, quantum interference, cryptography, Rust concurrency, distributed consensus, Linux virtualization, storage, and ideas -- authored in TypeScript and rendered reproducibly with **[Vizmatic](https://bvolpato.github.io/vizmatic/)**.
 
 Every video in this repository is built as code: exact numerical math, live 3D surfaces, conformal grid warps, state-machine visualizations, synchronized word-level captions, subtle musical sound cues, and an automated GitHub Pages gallery (with an agent-ready [`llms.txt`](llms.txt) published alongside the site).
 
-## Video Catalog (20 Explainers)
+## Video Catalog (21 Explainers)
 
 ### AI & ML Internals
 
@@ -46,6 +46,12 @@ Every video in this repository is built as code: exact numerical math, live 3D s
 | **Proofs for Real Systems (2/3): TLA+ & the Five-Step Bug** | Distributed order-retry protocol, live TLC explicit-state BFS uncovering a 5-step duplicate-shipment counterexample, atomic receipt repair, and weak vs strong fairness. | [videos/formal-verification/02-tla-plus](videos/formal-verification/02-tla-plus/) |
 | **Proofs for Real Systems (3/3): Lean 4 & the Shape of a Proof** | Tail-recursive list reversal tiles, why naive induction gets stuck on an empty accumulator, generalizing the hypothesis, and Lean 4's tiny trusted kernel. | [videos/formal-verification/03-lean4](videos/formal-verification/03-lean4/) |
 
+### Ideas & History
+
+| Video | What it teaches | Source |
+| --- | --- | --- |
+| **High Agency: Be the One They Call** | One phone call from a jail cell, after the essay by George Mack: three blades of one propeller, the wearable computer of Thorp and Shannon, the Wright brothers from a letter to 852 feet, and five bars that come out one by one. Solids with light and materials, a pen that writes, and a score in time with the voice. | [videos/high-agency](videos/high-agency/) |
+
 ## Quickstart
 
 ### Prerequisites
@@ -72,11 +78,31 @@ uv run factory/build.py --all
 
 Pass `--draft` for a fast 720p preview render, `--check-only` to run TypeScript and `vizmatic check` without rendering, or `--changed origin/main` to rebuild only modified videos (rebuilding all videos automatically whenever `factory/`, `package.json`, or `tsconfig.base.json` changes).
 
+| Option | What it does |
+| --- | --- |
+| `--jobs N` | Renders the movie in parts, N processes at a time. It helps a film with much `solid3d`. A run that stopped continues with the parts that are done. |
+| `--master` | Renders `dist/<output>-master.mp4` at 3840x2160 and 60 fps in half floats on the GPU, then `dist/<output>-1080p.mp4`, and checks both. |
+| `--verify` | After any render: `vizmatic narrated probe`, `sync` and `lag`, a full decode, the loudness, and `dist/<movie>.delivery.json` with the hash. |
+| `--motion` | Runs the layout check on every frame, too. |
+| `--web-copy` | Makes `dist/<output>.mp4` for the gallery from the 1080p copy of a master, and prints its hash for a release. |
+| `--released` | Downloads the movie of each video with a `release` in `meta.json`, and does not render it. GitHub Pages uses it. |
+
+| File of a video | Key | What it does |
+| --- | --- | --- |
+| `film.json` | `mix.music` | The WAV of a score, its level under the voice, and the depth of the band that the voice takes from it (`carve`, `duck`). |
+| `meta.json` | `score` | A script that writes that WAV from `timing.json`, such as `"score.py"`, or `{ "run": "score.py", "reads": ["data/notes.json"] }`. It runs again only when one of these files changes. |
+| `score.json` | | A plan for `vizmatic narrated score`, in place of a script. |
+| `assets/fonts` | | The fonts that the film registers with `registerFont`, with their licenses. |
+| `findings.json` | | The findings of the layout check that stay: `code`, `severity`, `text`, `most`, and the reason in `why`. Any other error stops the build. |
+| `meta.json` | `master` | Another `width` or `fps` for `--master`. |
+| `meta.json` | `release` | `url` and `sha256` of a released movie, for a video that is too slow for CI. |
+
 ### Multi-Layer Caching & Parallel Pages Deploys
 
 Both local runs and GitHub Actions cache every expensive stage independently:
 
 - **Voice cache (`audio/*.wav`, `timing.json`, and `audio/.cache/voice.json`):** Changing scene code or animations skips voice synthesis completely. When you edit one line of `script.json`, both Kokoro and ElevenLabs still reuse unchanged per-beat `.wav` files under `audio/`.
+- **Score cache (`audio/.cache/score.json`):** A video with a score of its own makes it again only when its script or plan, or `timing.json`, changes.
 - **Mix cache (`narration.wav` and `audio/.cache/mix.json`):** Changing visuals skips sound mixing. Changing only `film.json["mix"]` skips voice synthesis and remuxes `narration.wav` into the existing MP4 (`ffmpeg -c:v copy`) with zero frame re-rendering.
 - **Parallel Pages fan-out (`.github/workflows/pages.yml`):** A `plan` job warms the built Vizmatic cache once, then every video runs in its own parallel matrix job with `actions/cache@v4` for Vizmatic, `uv` Python packages, HuggingFace Kokoro weights, per-video audio, and per-video MP4s. Unchanged videos restore in seconds while changed videos render concurrently.
 

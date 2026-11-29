@@ -178,7 +178,8 @@ for (const dir of filmDirs) {
   const metaPath = join(dir, 'meta.json')
   const meta = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, 'utf8')) : {}
   const script = JSON.parse(readFileSync(join(dir, 'script.json'), 'utf8'))
-  const mp4Name = `${cfg.output}.mp4`
+  // The gallery shows the movie of a build. On a machine that has only a master, it shows the 1080p copy of the master.
+  const mp4Name = [`${cfg.output}.mp4`, `${cfg.output}-1080p.mp4`].find((name) => existsSync(join(dir, 'dist', name))) ?? `${cfg.output}.mp4`
   const mp4Path = join(dir, 'dist', mp4Name)
   const posterPath = join(dir, 'poster.png')
   const outDir = join(SITE_DIR, slug)
@@ -216,6 +217,7 @@ function groupTag(category) {
   if (c.includes('math') || c.includes('quantum')) return 'Math & Quantum'
   if (c.includes('crypto') || c.includes('distributed')) return 'Crypto & Consensus'
   if (c.includes('formal')) return 'Formal Verification'
+  if (c.includes('ideas')) return 'Ideas & History'
   return 'Systems & Linux'
 }
 
@@ -223,7 +225,7 @@ const featuredFilms = catalog
   .filter((c) => c.featured)
   .sort((a, b) => (b.published || '').localeCompare(a.published || ''))
 
-const filterGroups = ['All', 'AI & ML', 'Math & Quantum', 'Systems & Linux', 'Crypto & Consensus', 'Formal Verification']
+const filterGroups = ['All', 'AI & ML', 'Math & Quantum', 'Systems & Linux', 'Crypto & Consensus', 'Formal Verification', 'Ideas & History']
 const groupCounts = Object.fromEntries(
   filterGroups.map((g) => [g, g === 'All' ? catalog.length : catalog.filter((c) => groupTag(c.category) === g).length]),
 )
