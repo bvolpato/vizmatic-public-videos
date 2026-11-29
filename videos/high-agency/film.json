@@ -1,0 +1,13 @@
+{
+  "entry": "film.ts",
+  "output": "High-Agency-Be-the-One-They-Call",
+  "look": "midnight",
+  "voice": { "name": "af_heart", "speed": 1.12 },
+  "check": ["--text-size", "26"],
+  "mix": {
+    "polish": true,
+    "loudness": -14,
+    "music": { "wav": "assets/score.wav", "level": -9, "carve": 11, "duck": 1.5 },
+    "effects": []
+  }
+}
