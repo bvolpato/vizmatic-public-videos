@@ -1,0 +1,89 @@
+{
+  "timeline": { "intro": 0.18, "pause": 0.12, "gap": 0.42, "tail": 3.2 },
+  "pronounce": { "AI": "A I", "RSA": "R S A", "ML-KEM": "M L Kem", "ML-DSA": "M L D S A", "quasi-polynomial": "kwah zee polynomial" },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "The RSA rumor and the lattice result",
+      "beats": [
+        { "say": "Had an AI lab cracked RSA? By November twenty-ninth, that rumor was spreading online.", "hold": 0.34 },
+        { "say": "On November thirtieth, Anthropic published four papers on lattices. None showed a break of RSA.", "hold": 0.55 },
+        { "say": "Here's the surprise. An AI model found a quantum shortcut in the very kind of math we chose to resist quantum computers.", "hold": 0.35 },
+        { "say": "Two standards use that structure. Two devices can use ML-KEM to establish a shared secret. With ML-DSA, you can check the signature on a software update.", "hold": 0.25 },
+        { "say": "Does this make it practical to steal the secret or forge the signature? No. The key to understanding why is which part of the pattern grows.", "hold": 0.65 }
+      ]
+    },
+    {
+      "id": "points",
+      "title": "Which light did we move?",
+      "beats": [
+        { "say": "Start at one light. Step this way. Or that way. Take whole steps in either direction, forward or back.", "hold": 0.18 },
+        { "say": "All the places you can land form a lattice.", "hold": 0.8 },
+        { "say": "I've picked one light and nudged it a little. You only see where it landed. Which light did it come from?", "hold": 2.15 },
+        { "say": "That one. Easy in this picture.", "hold": 0.34 },
+        { "say": "Now imagine hundreds of secret numbers. You see weighted sums of them. Each sum gets a tiny nudge, and wraps around like the hours on a clock.", "hold": 0.35 },
+        { "say": "Finding the secret from those noisy sums is a problem called Learning with Errors.", "hold": 0.55 }
+      ]
+    },
+    {
+      "id": "shift",
+      "title": "The number that changes sign",
+      "beats": [
+        { "say": "Both standards use an extra rule. Here's a miniature version. Watch the two.", "hold": 0.7 },
+        { "say": "Shift the row one place. The two wraps around and comes back as minus two.", "hold": 0.8 },
+        { "say": "Again. Now the four comes back as minus four.", "hold": 0.55 },
+        { "say": "One row determines this whole block. That saves space and helps make the math fast.", "hold": 0.25 },
+        { "say": "It's this extra algebraic structure that the new quantum method can exploit.", "hold": 1.1 }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Bigger rings or more rings?",
+      "beats": [
+        { "say": "Picture a row of numbers as a ring of lights. There are two ways to make the system bigger.", "hold": 0.25 },
+        { "say": "First, keep two rings, and give each one more and more places.", "hold": 0.58 },
+        { "say": "For certain problems that grow this way, the paper gives a quantum cost bound called quasi-polynomial.", "hold": 0.22 },
+        { "say": "It grows more slowly than an exponential. It can still start unimaginably high.", "hold": 0.55 },
+        { "say": "Now watch what happens when you choose a higher security level in ML-KEM.", "hold": 0.38 },
+        { "say": "Two rings. Three. Four.", "hold": 0.65 },
+        { "say": "Look closely. How many places per ring? Still two hundred and fifty-six.", "hold": 3.3 },
+        { "say": "The signature standard keeps that same size, too. Both add more components. The speedup shows up as each component gets bigger.", "hold": 0.6 }
+      ]
+    },
+    {
+      "id": "clocks",
+      "title": "A clock for every atom",
+      "beats": [
+        { "say": "So how much work would this method take today?", "hold": 0.4 },
+        { "say": "Imagine giving every atom in the observable universe a clock.", "hold": 0.35 },
+        { "say": "Set each clock to a trillion ticks a second, from the Big Bang until now.", "hold": 0.45 },
+        { "say": "Add up all the ticks. The total has about a hundred and ten digits.", "hold": 0.6 },
+        { "say": "Two to the power of a thousand has three hundred and two.", "hold": 3.4 },
+        { "say": "Outside reviewers estimate that even that many quantum operations would fall far short, for this method, on the smallest versions of both standards.", "hold": 0.45 },
+        { "say": "Earlier attacks would cost much less. Even those are out of reach.", "hold": 0.6 }
+      ]
+    },
+    {
+      "id": "outlook",
+      "title": "Where confidence changed",
+      "beats": [
+        { "say": "Anthropic now has less confidence in structured lattices long term. Could a better idea bring the cost down at today's sizes? That question is open.", "hold": 0.35 },
+        { "say": "The team reported no faster classical attack on mainstream lattice systems.", "hold": 0.24 },
+        { "say": "And for systems without this extra structure, they found no quantum speedup either.", "hold": 0.3 },
+        { "say": "Suppose it were easy to recover secrets from certain noisy sums. One paper shows that a quantum computer could then find short steps even in the hardest lattices.", "hold": 0.42 },
+        { "say": "Researchers believe that task is hard. That link strengthens the case for unstructured lattices.", "hold": 0.5 }
+      ]
+    },
+    {
+      "id": "choices",
+      "title": "What should you do?",
+      "beats": [
+        { "say": "What should you do? If you use these systems, this result calls for no change on your part.", "hold": 0.46 },
+        { "say": "If you build them, the reviewers say to keep moving to post-quantum cryptography. Older systems would be far easier for a quantum computer to break. Choose the strongest level your application can support.", "hold": 0.28 },
+        { "say": "A well-designed hybrid can combine two different kinds of math. If one fails, the other can still protect the shared secret.", "hold": 0.52 },
+        { "say": "And build in a way to swap either method out. That gets easier when we have more standards to choose from.", "hold": 0.8 },
+        { "say": "Protect the secret. Keep the math replaceable.", "hold": 1.05 }
+      ]
+    }
+  ]
+}

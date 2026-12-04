@@ -1,0 +1,11 @@
+{
+  "title": "The Shape of a Secret",
+  "description": "An RSA-2048 rumor spread online. The next day, Anthropic published a quantum result about lattices. A ring of 256 lights and a clock for every atom show why ML-KEM and ML-DSA remain out of reach for this method, and what to do now.",
+  "category": "Cryptography",
+  "featured": true,
+  "published": "2026-11-30",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "posterAt": 0.45
+}

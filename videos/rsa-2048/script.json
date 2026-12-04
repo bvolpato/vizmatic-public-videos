@@ -1,0 +1,142 @@
+{
+  "timeline": {
+    "intro": 0.7,
+    "pause": 0.2,
+    "gap": 0.36,
+    "tail": 1.4
+  },
+  "pronounce": {
+    "RSA": "R S A",
+    "AI": "A I",
+    "SHA-256": "shah two fifty six",
+    "TLS": "T L S",
+    "SSH": "S S H",
+    "GPUs": "G P U's",
+    "GPU-years": "G P U years",
+    "Ed25519": "E D two five five one nine"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "The Rumor: Has RSA-2048 Been Cracked?",
+      "beats": [
+        {
+          "say": "This number is six hundred seventeen digits long: two secret primes multiplied together. Locks like it guard websites, updates, and signatures worldwide.",
+          "hold": 0.3
+        },
+        {
+          "say": "In November, a rumor took off: a frontier AI lab has cracked a lock this size. As of November thirtieth, nobody has published factors, a paper, or code. And some signs point elsewhere, to lattices: the math inside the new post-quantum locks.",
+          "hold": 0.35
+        },
+        {
+          "say": "Peter Shor, who found the quantum way to factor, sees no real evidence, and says a lab could prove it easily without giving away how. Publish two numbers, and any phone can check.",
+          "hold": 0.4
+        }
+      ]
+    },
+    {
+      "id": "lock",
+      "title": "How the Lock Works: One Way In, One Secret Out",
+      "beats": [
+        {
+          "say": "Here is the lock in miniature: twenty-three times fifty-three. Multiplying is instant. Pulling the product apart is the hard part.",
+          "hold": 0.3
+        },
+        {
+          "say": "Anyone can use the public product to scramble a message: cube every number, keep the remainder, and a picture turns to noise.",
+          "hold": 0.4
+        },
+        {
+          "say": "Undoing it takes a private exponent that only the two primes reveal. One more power, and the picture is back. Find the primes, and you own the lock.",
+          "hold": 0.4
+        }
+      ]
+    },
+    {
+      "id": "factor",
+      "title": "How It Could Break: Squares, GPUs, or Qubits",
+      "beats": [
+        {
+          "say": "The best public attacks hunt for squares. Thirty-five squared sits six above our number. Thirty-seven squared, one hundred fifty. Six times one hundred fifty is nine hundred, a perfect square, and a secret prime falls out.",
+          "hold": 0.4
+        },
+        {
+          "say": "In September, a sieve built on that idea factored eight hundred ninety-six bits, in ten days, on up to two thousand forty-eight GPUs.",
+          "hold": 0.3
+        },
+        {
+          "say": "But two thousand forty-eight bits is another mountain: about one trillion GPU-years by that road. Breaking every key this size needs a new algorithm, or a quantum computer larger than any shown.",
+          "hold": 0.45
+        }
+      ]
+    },
+    {
+      "id": "breaks",
+      "title": "What Would Break: Identity First",
+      "beats": [
+        {
+          "say": "If a practical crack is real, identity breaks first. Mozilla trusts one hundred thirteen root keys, and twenty are exactly this size. Crack one, and you can sign a fake certificate for almost any website.",
+          "hold": 0.35
+        },
+        {
+          "say": "The same kind of key signs software updates, boot code, and login tokens. A forgery would look perfectly real.",
+          "hold": 0.3
+        },
+        {
+          "say": "And old secrets open: recorded sessions and emails locked with RSA become readable, and no update can take them back.",
+          "hold": 0.4
+        }
+      ]
+    },
+    {
+      "id": "survives",
+      "title": "What Survives: Banking, Bitcoin, and AES",
+      "beats": [
+        {
+          "say": "But much of the wall is other stone. AES, SHA-256, and the cipher on your disk do not rest on factoring. TLS one point three agrees on fresh keys without RSA, so that recorded traffic stays sealed.",
+          "hold": 0.35
+        },
+        {
+          "say": "Your bank bends, but does not vanish. When a chip card asks the bank, it uses symmetric keys, and ledgers can be audited and corrected. The danger you would meet is a fake bank website or app.",
+          "hold": 0.35
+        },
+        {
+          "say": "Bitcoin does not use RSA, so factoring cannot forge its signatures. A large quantum computer is another story: it breaks Bitcoin's curve too, and over a third of all bitcoin has already shown its public key.",
+          "hold": 0.45
+        }
+      ]
+    },
+    {
+      "id": "act",
+      "title": "What to Do Now",
+      "beats": [
+        {
+          "say": "So what now? Most people: install updates, use an encrypted messenger, turn on bank alerts, and ignore anyone who says to move your coins tonight.",
+          "hold": 0.35
+        },
+        {
+          "say": "If you run systems: turn on hybrid post-quantum TLS, so that if lattices fall, the classical half still holds. Replace RSA keys in SSH, and find every secret and signature that still depends on it.",
+          "hold": 0.35
+        },
+        {
+          "say": "Then make the lock swappable. United States standards already plan to disallow RSA, and today's elliptic curves, after twenty thirty-five.",
+          "hold": 0.45
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "title": "Two Numbers",
+      "beats": [
+        {
+          "say": "If factoring falls, the proof is two numbers. Until someone shows them, do not panic.",
+          "hold": 0.35
+        },
+        {
+          "say": "But do not wait for them, either.",
+          "hold": 1.4
+        }
+      ]
+    }
+  ]
+}

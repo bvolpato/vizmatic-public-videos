@@ -1,0 +1,24 @@
+{
+  "entry": "film.ts",
+  "output": "The-Shape-of-a-Secret",
+  "look": "midnight",
+  "voice": { "name": "af_heart", "speed": 1.06 },
+  "check": ["--text-size", "26"],
+  "mix": {
+    "polish": true,
+    "music": { "level": -17, "duck": 0, "carve": 12 },
+    "effects": [
+      { "scene": "hook", "beat": 1, "word": "lattices", "sound": "slide", "gain": 0.07 },
+      { "scene": "points", "beat": 0, "word": "this", "sound": "tap", "gain": 0.09 },
+      { "scene": "points", "beat": 0, "word": "that", "sound": "tap", "gain": 0.09 },
+      { "scene": "points", "beat": 3, "word": "That", "sound": "bell", "gain": 0.07 },
+      { "scene": "shift", "beat": 1, "word": "minus", "sound": "bell", "gain": 0.06 },
+      { "scene": "shift", "beat": 2, "word": "minus", "sound": "bell", "gain": 0.05 },
+      { "scene": "growth", "beat": 5, "word": "Three", "sound": "latch", "gain": 0.06 },
+      { "scene": "growth", "beat": 5, "word": "Four", "sound": "latch", "gain": 0.07 },
+      { "scene": "clocks", "beat": 2, "word": "ticks", "sound": "tap", "gain": 0.06 },
+      { "scene": "choices", "beat": 3, "word": "swap", "sound": "latch", "gain": 0.06 },
+      { "scene": "choices", "beat": 4, "word": "replaceable", "sound": "resolve", "gain": 0.08 }
+    ]
+  }
+}

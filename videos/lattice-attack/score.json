@@ -1,0 +1,20 @@
+{
+  "key": "D minor",
+  "tempo": 92,
+  "seed": 256,
+  "sections": [
+    { "scene": "hook", "mood": "tense", "energy": [0.46, 0.27] },
+    { "scene": "points", "mood": "intimate", "energy": [0.31, 0.4] },
+    { "scene": "shift", "mood": "calm", "energy": [0.22, 0.45] },
+    { "scene": "growth", "mood": "drive", "energy": [0.3, 0.5] },
+    { "scene": "growth", "beat": 4, "word": "watch", "mood": "tense", "energy": [0.33, 0.63] },
+    { "scene": "clocks", "mood": "wonder", "energy": [0.26, 0.74] },
+    { "scene": "outlook", "mood": "intimate", "energy": [0.36, 0.24] },
+    { "scene": "choices", "mood": "wonder", "energy": [0.29, 0.64] }
+  ],
+  "moments": [
+    { "scene": "growth", "beat": 6, "word": "Still", "accent": "bell" },
+    { "scene": "clocks", "beat": 4, "word": "three", "accent": "hit" },
+    { "scene": "choices", "beat": 4, "word": "replaceable", "accent": "none" }
+  ]
+}

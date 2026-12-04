@@ -4,7 +4,7 @@ Open-source, code-first cinematic explainer videos covering AI internals, mathem
 
 Every video in this repository is built as code: exact numerical math, live 3D surfaces, conformal grid warps, state-machine visualizations, synchronized word-level captions, subtle musical sound cues, and an automated GitHub Pages gallery (with an agent-ready [`llms.txt`](llms.txt) published alongside the site).
 
-## Video Catalog (21 Explainers)
+## Video Catalog (23 Explainers)
 
 ### AI & ML Internals
 
@@ -31,6 +31,8 @@ Every video in this repository is built as code: exact numerical math, live 3D s
 
 | Video | What it teaches | Source |
 | --- | --- | --- |
+| **The Shape of a Secret** | The film traces the November 29 RSA rumor and the November 30 lattice announcement. A ring of 256 lights and a clock for every atom show why the new quantum method remains impractical for ML-KEM and ML-DSA. The closing scene explains what users and engineers should do. | [videos/lattice-attack](videos/lattice-attack/) |
+| **RSA-2048: What Breaks, What Survives, and What to Do Now** | The November 2026 rumor against the public record: 1,219 dots that really encrypt and decrypt (`m^3 mod 1219`), a congruence of squares, the verified factors of RSA-896, the `~10^12` GPU-year mountain, 113 web root keys (20 are RSA-2048), and what a factoring break does to banking, Bitcoin, and AES. | [videos/rsa-2048](videos/rsa-2048/) |
 | **Zero-Knowledge Proofs: Proving a Secret Without Showing a Bit** | 192-byte proof vault, R1CS arithmetization (`x^3 + x + 5 = 35`), orbiting 3D Schwartz-Zippel honest vs forged polynomial surfaces, and homomorphic elliptic-curve hiding. | [videos/zk-snarks](videos/zk-snarks/) |
 | **Raft Consensus & Split-Brain: Why Distributed Systems Survive Partitions** | 5-node network partition, randomized election timers, minority `2/5` ghost entry vs majority `3/5` commit + term fencing, and orbiting 3D quorum-intersection planes (`2q - N >= 1`). | [videos/raft-consensus](videos/raft-consensus/) |
 | **Inside an SSD: B-Trees vs LSM-Trees and the Write-Amplification Wall** | 4 KB writes vs 4 MB flash erase blocks (`10x-30x` write amp), B-Tree random leaf mutations, orbiting 3D leveled LSM pyramid (`L0 -> L3`), and `0.82%` FPR Bloom filter laser gates. | [videos/lsm-vs-btree](videos/lsm-vs-btree/) |

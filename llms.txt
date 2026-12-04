@@ -16,7 +16,7 @@ Follow this exact workflow when asked to create or improve a cinematic explainer
    - Set `"featured": true` and `"published": "YYYY-MM-DD"` in `videos/<slug>/meta.json` to feature new releases on the homepage spotlight.
 2. **Design for cinema, not PowerPoint:**
    - Full-bleed `1920 x 1080` dark canvas (`bleed: true`, `bloom: 0.22-0.24`, `#070910`), zero slide headers, zero `01 / 05` counters, zero boxy bullet cards, and zero unnecessary caveats/credits.
-   - Open directly on Scene 1 (`hook`) from frame 0 (`intro: false`, `firstSceneTransition: 'cut'` in `film.ts`) with zero split-second intro title flash in the MP4. Put dedicated 1920x1080 thumbnail artwork in `scenes/poster.ts` (`export const poster: IntroFunction`); `factory/build.py` renders `poster.png` directly from `scenes/poster.ts` (and supports `--poster-only`). Target **2:30-3:30** total duration.
+   - Open directly on Scene 1 (`hook`) from frame 0 (`intro: false`, `firstSceneTransition: 'cut'` in `film.ts`) with zero split-second intro title flash in the MP4. Put dedicated 1920x1080 thumbnail artwork in `scenes/poster.ts` (`export const poster: IntroFunction`); `factory/build.py` renders `poster.png` directly from `scenes/poster.ts` (and supports `--poster-only`).
    - Teach **mechanisms** visually (crossing wires with traveling photons, sweeping laser cuts, 3D surface morphs) rather than static history charts.
    - Use plain-English analogies for hard concepts and visceral scale analogies for large numbers (for example, comparing `2^266 ≈ 10^80` directly to atoms in the observable universe).
    - Keep all visible text `>= 26 px`, diversify poster layouts relative to neighboring videos, and rely on `factory/style.ts`'s 9-stop smooth `nebula()` plus `libx264` final encoding (default in `factory/build.py`) to avoid dark-gradient banding.
@@ -46,11 +46,13 @@ Follow this exact workflow when asked to create or improve a cinematic explainer
 
 ## Latest Featured Films
 
+- [The Shape of a Secret](https://bvolpato.github.io/vizmatic-public-videos/lattice-attack/) follows the November 2026 RSA rumor and the release of four lattice papers. A signed shift, a ring of 256 lights and a clock for every atom explain the quantum result, its limits for ML-KEM and ML-DSA and the implications for users and engineers (`videos/lattice-attack/`).
+- [RSA-2048: What Breaks, What Survives, and What to Do Now](https://bvolpato.github.io/vizmatic-public-videos/rsa-2048/): The rumor of November 2026 against the public record, a small RSA lock that really encrypts and decrypts on screen, the squares behind factoring, the 113 root keys of the web, banking and Bitcoin under a factoring break, and what to do now. All 617 digits of RSA-2048 are drawn as strokes of light (`videos/rsa-2048/`).
 - [High Agency: Be the One They Call](https://bvolpato.github.io/vizmatic-public-videos/high-agency/): One phone call from a jail cell, after the essay by George Mack: a propeller of three blades, the wearable computer of Thorp and Shannon, the Wright brothers, and five bars. `solid3d` with light and materials, `handwriting`, `registerFont`, and a score in time with the voice (`videos/high-agency/`).
 - [P vs NP: The $1,000,000 Problem & the Live AI Proof Fleet](https://bvolpato.github.io/vizmatic-public-videos/p-vs-np/): Exponential search (`2^266 ≈ 10^80` universe atoms), linear 3-SAT verification, what breaks if `P = NP` vs `P != NP`, three proof walls explained simply, and the live `pequalnp.com` Lean 4 AI proof fleet (`videos/p-vs-np/`).
 - [Matrix Multiplication: Why ω = 9/4 Changes Computing](https://bvolpato.github.io/vizmatic-public-videos/matrix-exponent/): Visual evolution from Strassen crossing wires to Border Rank, Laser blocks, and polynomial degenerations, CAT(0) tripod geometry, the exact `α = 1/2` rectangular law, and real AI/GPU implications (`videos/matrix-exponent/`).
 
-## Full Catalog (21 Films)
+## Full Catalog (23 Films)
 
 ### AI & ML Internals
 - [FlashAttention: Why GPUs Spend 90% of Their Time Waiting](https://bvolpato.github.io/vizmatic-public-videos/flash-attention/): `videos/flash-attention/`
@@ -68,6 +70,8 @@ Follow this exact workflow when asked to create or improve a cinematic explainer
 - [Quantum Computing Without the Hype: Shor's Algorithm & Interference](https://bvolpato.github.io/vizmatic-public-videos/shors-algorithm/): `videos/shors-algorithm/`
 
 ### Cryptography, Distributed Systems & Linux
+- [The Shape of a Secret](https://bvolpato.github.io/vizmatic-public-videos/lattice-attack/) (`videos/lattice-attack/`)
+- [RSA-2048: What Breaks, What Survives, and What to Do Now](https://bvolpato.github.io/vizmatic-public-videos/rsa-2048/): `videos/rsa-2048/`
 - [Zero-Knowledge Proofs: Proving a Secret Without Showing a Bit](https://bvolpato.github.io/vizmatic-public-videos/zk-snarks/): `videos/zk-snarks/`
 - [Raft Consensus & Split-Brain: Why Distributed Systems Survive Partitions](https://bvolpato.github.io/vizmatic-public-videos/raft-consensus/): `videos/raft-consensus/`
 - [Inside an SSD: B-Trees vs LSM-Trees and the Write-Amplification Wall](https://bvolpato.github.io/vizmatic-public-videos/lsm-vs-btree/): `videos/lsm-vs-btree/`

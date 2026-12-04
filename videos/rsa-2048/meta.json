@@ -1,0 +1,11 @@
+{
+  "title": "RSA-2048: What Breaks, What Survives, and What to Do Now",
+  "description": "The rumor that RSA-2048 has been cracked, checked against the public record: how the lock works, what a real break would hit first, what it would not touch (banking ledgers, Bitcoin, AES), and what to do now.",
+  "category": "Cryptography",
+  "featured": true,
+  "published": "2026-11-30",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "posterAt": 0.45
+}

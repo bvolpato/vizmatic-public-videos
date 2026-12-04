@@ -1,0 +1,107 @@
+{
+  "entry": "film.ts",
+  "output": "RSA-2048-What-Breaks-What-Survives",
+  "look": "midnight",
+  "voice": {
+    "name": "am_michael",
+    "speed": 1.24
+  },
+  "check": [
+    "--text-size",
+    "26"
+  ],
+  "mix": {
+    "seed": 2048,
+    "levels": {
+      "under": -31,
+      "pause": -25,
+      "card": -21
+    },
+    "effects": [
+      {
+        "scene": "hook",
+        "beat": 1,
+        "word": "cracked",
+        "sound": "latch",
+        "gain": 0.06
+      },
+      {
+        "scene": "hook",
+        "beat": 1,
+        "word": "lattices",
+        "sound": "bell",
+        "gain": 0.045
+      },
+      {
+        "scene": "hook",
+        "beat": 2,
+        "word": "check",
+        "sound": "bell",
+        "gain": 0.05
+      },
+      {
+        "scene": "lock",
+        "beat": 1,
+        "word": "noise",
+        "sound": "latch",
+        "gain": 0.045
+      },
+      {
+        "scene": "lock",
+        "beat": 2,
+        "word": "back",
+        "sound": "bell",
+        "gain": 0.05
+      },
+      {
+        "scene": "factor",
+        "beat": 0,
+        "word": "prime",
+        "sound": "bell",
+        "gain": 0.05
+      },
+      {
+        "scene": "breaks",
+        "beat": 0,
+        "word": "sign",
+        "sound": "latch",
+        "gain": 0.06
+      },
+      {
+        "scene": "breaks",
+        "beat": 2,
+        "word": "open",
+        "sound": "latch",
+        "gain": 0.045
+      },
+      {
+        "scene": "survives",
+        "beat": 2,
+        "word": "third",
+        "sound": "latch",
+        "gain": 0.045
+      },
+      {
+        "scene": "act",
+        "beat": 1,
+        "word": "holds",
+        "sound": "bell",
+        "gain": 0.045
+      },
+      {
+        "scene": "act",
+        "beat": 2,
+        "word": "swappable",
+        "sound": "latch",
+        "gain": 0.055
+      },
+      {
+        "scene": "finale",
+        "beat": 1,
+        "word": "wait",
+        "sound": "resolve",
+        "gain": 0.06
+      }
+    ]
+  }
+}
